@@ -7,6 +7,7 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(message)s",
 )
 
+# 배치잡 & 완료
 def batch_job():
     logging.info("배치 작업 시작")
     # 여기에 수집/정제/적재 로직 작성
@@ -29,7 +30,7 @@ def main():
         misfire_grace_time=300,
     )
 
-    # 30분 간격 실행 예시
+    # 30분 간격 실행  - 잡 스케쥴러
     # scheduler.add_job(batch_job, trigger="interval", minutes=30, id="interval_batch")
 
     scheduler.start()
