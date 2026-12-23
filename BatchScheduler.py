@@ -2,7 +2,7 @@ import logging
 import time
 from apscheduler.schedulers.background import BackgroundScheduler
 
-# basic config ---- 
+# basic config ------ 
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s",
