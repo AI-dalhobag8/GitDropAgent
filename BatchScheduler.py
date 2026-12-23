@@ -2,13 +2,16 @@ import logging
 import time
 from apscheduler.schedulers.background import BackgroundScheduler
 
-
 # basic config ---- 
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s",
 )
 
+def shutdown_handler(signum, frame):
+    logger.info("종료 신호(%s) 수신, 스케줄러 종료 중...", signum)
+    scheduler.shutdown(wait=False)
+    sys.exit(0)
 
 
 # 배치잡 & 완료  ---------- 2026.12.20
