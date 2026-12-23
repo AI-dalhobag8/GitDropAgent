@@ -1,7 +1,7 @@
 # ValidateCheck.py
 import pandas as pd
 
-
+# ------------- 데이터프레임 체크 ------------
 class DataFrameValidator:
     def __init__(self, required_columns: list[str]):
         self.required_columns = required_columns
