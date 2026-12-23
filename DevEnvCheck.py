@@ -6,9 +6,10 @@ import torch
 print("=" * 40)
 print("1. OS & Python dev info")
 print("=" * 40)
-print(f"OS           : {platform.system()} {platform.release()} ({platform.machine()})")
 print(f"Python 버전  : {platform.python_version()}")
 print(f"현재 작업경로: {os.getcwd()}")
+print(f"OS           : {platform.system()} {platform.release()} ({platform.machine()})")
+
 
 print("\n" + "=" * 40)
 print("2. 주요 환경 변수 (os.environ) 체크")
