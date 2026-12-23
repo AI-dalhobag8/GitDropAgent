@@ -1,10 +1,10 @@
 import torch
 
-# 1. CUDA 사용 가능 여부 확인 (Check)
+# 1. CUDA 사용 가능 여부 확인 
 is_available = torch.cuda.is_available()
 print(f"CUDA 사용 가능 여부: {is_available}")
 
-# 2. 디바이스 설정 (Set)
+# 2. 디바이스 설정  - torch용
 device = torch.device("cuda" if is_available else "cpu")
 print(f"설정된 디바이스: {device}")
 
