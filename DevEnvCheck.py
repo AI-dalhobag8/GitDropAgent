@@ -5,8 +5,8 @@ import torch
 
 print("=" * 40)
 print("1. OS & Python dev info")
-print(f"Python 버전  : {platform.python_version()}")
 print(f"현재 작업경로: {os.getcwd()}")
+print(f"Python 버전  : {platform.python_version()}")
 print("=" * 40)
 print(f"OS           : {platform.system()} {platform.release()} ({platform.machine()})")
 
