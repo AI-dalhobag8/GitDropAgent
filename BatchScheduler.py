@@ -3,19 +3,20 @@ import time
 from apscheduler.schedulers.background import BackgroundScheduler
 
 
-# 배치잡 & 완료  ------ 2026.12.20
-def batch_job():
-    logging.info("배치 작업 시작")
-    # 여기에 수집/정제/적재 로직 작성
-    time.sleep(1)
-    logging.info("배치 작업 완료")
-
-
 # basic config ---- 
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s",
 )
+
+
+
+# 배치잡 & 완료  ---------- 2026.12.20
+def batch_job():
+    logging.info("배치 작업 시작")
+    # 여기에 수집/정제/적재 로직 작성
+    time.sleep(1)
+    logging.info("배치 작업 완료")
 
 # main call
 def main():
