@@ -1,0 +1,2452 @@
+[
+  {
+    "time": "2026-12-21 23:20:04",
+    "repo": "local_repo",
+    "cmd": "git add -- 워크플로우.jpg",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:20:04",
+    "repo": "local_repo",
+    "cmd": "git commit -m 작업1->2",
+    "ok": true,
+    "msg": "[main bf07abe] 작업1->2\n 1 file changed, 0 insertions(+), 0 deletions(-)\n create mode 100644 워크플로우.jpg"
+  },
+  {
+    "time": "2026-12-21 23:20:53",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n * [new branch]      main -> main"
+  },
+  {
+    "time": "2026-12-21 23:21:04",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "Everything up-to-date"
+  },
+  {
+    "time": "2026-12-21 23:21:26",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "Everything up-to-date"
+  },
+  {
+    "time": "2026-12-21 23:22:47",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "Everything up-to-date"
+  },
+  {
+    "time": "2026-12-21 23:24:59",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/AI-dalhobag8/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-21 23:29:35",
+    "repo": "local_repo",
+    "cmd": "git add -- main.py",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:29:35",
+    "repo": "local_repo",
+    "cmd": "git commit -m 불필요한 수정 시각 출력문 제거",
+    "ok": true,
+    "msg": "[main f8a1dbe] 불필요한 수정 시각 출력문 제거\n 1 file changed, 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-21 23:30:25",
+    "repo": "local_repo",
+    "cmd": "git add -- main.py",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:30:39",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   bf07abe..ef1ab25  main -> main"
+  },
+  {
+    "time": "2026-12-21 23:31:24",
+    "repo": "local_repo",
+    "cmd": "git add -- main.py config.py",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:32:09",
+    "repo": "local_repo",
+    "cmd": "git switch -c branch_test",
+    "ok": true,
+    "msg": "Switched to a new branch 'branch_test'"
+  },
+  {
+    "time": "2026-12-21 23:32:20",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-21 23:32:23",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test'"
+  },
+  {
+    "time": "2026-12-21 23:32:56",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-21 23:32:56",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit branch_test",
+    "ok": true,
+    "msg": "Already up to date."
+  },
+  {
+    "time": "2026-12-21 23:33:54",
+    "repo": "git_agent_dir",
+    "cmd": "git clone https://***@github.com/AI-dalhobag8/remote_repo C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo",
+    "ok": true,
+    "msg": "Cloning into 'C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo'..."
+  },
+  {
+    "time": "2026-12-21 23:33:54",
+    "repo": "teammate_repo",
+    "cmd": "git config user.name teammate",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:33:54",
+    "repo": "teammate_repo",
+    "cmd": "git config user.email teammate@example.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:33:55",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://***@github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:33:55",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:33:55",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-21 23:33:55",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at ef1ab25 main.py의 hello 함수 출력 메시지 추가 및 들여쓰기 수정"
+  },
+  {
+    "time": "2026-12-21 23:33:55",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:33:55",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main 0ceec7a] 팀원 : README.md 수정\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-21 23:36:40",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://***@github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:36:40",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:36:40",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-21 23:36:40",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at ef1ab25 main.py의 hello 함수 출력 메시지 추가 및 들여쓰기 수정"
+  },
+  {
+    "time": "2026-12-21 23:36:41",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:36:41",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main 0b02ae8] 팀원 : README.md 수정\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-21 23:36:42",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   ef1ab25..0b02ae8  main -> main"
+  },
+  {
+    "time": "2026-12-21 23:38:00",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:38:00",
+    "repo": "local_repo",
+    "cmd": "git commit -m README.md에 내용 추가 및 워크스페이스 경로 변경 반영",
+    "ok": true,
+    "msg": "[main 0e1db4f] README.md에 내용 추가 및 워크스페이스 경로 변경 반영\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-21 23:38:06",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/AI-dalhobag8/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want "
+  },
+  {
+    "time": "2026-12-21 23:38:23",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/AI-dalhobag8/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-21 23:38:27",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:38:28",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main d0b4b63] Merge branch 'main' of https://github.com/AI-dalhobag8/remote_repo"
+  },
+  {
+    "time": "2026-12-21 23:38:30",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   0b02ae8..d0b4b63  main -> main"
+  },
+  {
+    "time": "2026-12-21 23:47:41",
+    "repo": "local_repo",
+    "cmd": "git add -- ml/test.py ml/test2.py",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-21 23:47:41",
+    "repo": "local_repo",
+    "cmd": "git commit -m 새 파일 추가: ml test, dfkdjfkdfdjk",
+    "ok": true,
+    "msg": "[main de41b75] 새 파일 추가: ml test, dfkdjfkdfdjk\n 2 files changed, 2 insertions(+)\n create mode 100644 ml/test.py\n create mode 100644 ml/test2.py"
+  },
+  {
+    "time": "2026-12-21 23:47:46",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   d0b4b63..de41b75  main -> main"
+  },
+  {
+    "time": "2026-12-22 01:58:27",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "de41b75c3d2bb539cbbd58a99a57c822737512a3\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 02:02:35",
+    "repo": "local_repo",
+    "cmd": "git add -- 1 2 3 .gitignore README.md README_bak_20261221233830.md calc.py config.py main.py ml/test.py ml/test2.py utils.py 워크플로우.jpg",
+    "ok": false,
+    "msg": "The following paths are ignored by one of your .gitignore files:\nREADME_bak_20261221233830.md\nhint: Use -f if you really want to add them.\nhint: Disable this message with \"git config set advice.addIgnoredFile false\""
+  },
+  {
+    "time": "2026-12-22 02:02:35",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] 1, 2, 3, .gitignore, README.md, README_bak_20261221233830.md, calc.py, config.py, main.py, ml/test.py, ml/test2.py, utils.py, 워크플로우.jpg 수정 (2026-12-22 02:02:35)",
+    "ok": true,
+    "msg": "[main 4000dcf] [agent] 1, 2, 3, .gitignore, README.md, README_bak_20261221233830.md, calc.py, config.py, main.py, ml/test.py, ml/test2.py, utils.py, 워크플로우.jpg 수정 (2026-12-22 02:02:35)\n 5 files changed, 9 insertions(+), 1 deletion(-)\n create mode 100644 .gitignore\n create mode 100644 1\n create mode 1"
+  },
+  {
+    "time": "2026-12-22 02:30:25",
+    "repo": "local_repo",
+    "cmd": "git add -- ml/test.py",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 02:30:25",
+    "repo": "local_repo",
+    "cmd": "git commit -m ml/test.py 주석 내용 수정",
+    "ok": true,
+    "msg": "[main 1e65d6c] ml/test.py 주석 내용 수정\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 02:32:56",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   de41b75..1e65d6c  main -> main"
+  },
+  {
+    "time": "2026-12-22 02:58:39",
+    "repo": "local_repo",
+    "cmd": "git config user.email 357651569+AI-dalhobag8@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 03:32:13",
+    "repo": "local_repo",
+    "cmd": "git switch -c branch_test2",
+    "ok": true,
+    "msg": "Switched to a new branch 'branch_test2'"
+  },
+  {
+    "time": "2026-12-22 03:32:31",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 03:32:33",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test'"
+  },
+  {
+    "time": "2026-12-22 03:32:58",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test2",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test2'"
+  },
+  {
+    "time": "2026-12-22 03:33:34",
+    "repo": "local_repo",
+    "cmd": "git add -- br-test.py",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 03:33:34",
+    "repo": "local_repo",
+    "cmd": "git commit -m The diff는 \"#dfdfdf11111\" 한 줄뿐이고 실제 코드 변경 내용을 알 수 없어 정확한 메시지를 작성하기 어렵습니다. 변경 내용이 담긴 diff를 다시 보내주시면 한국어 커밋 메시지를 작성하겠습니다.",
+    "ok": true,
+    "msg": "[branch_test2 1185a39] The diff는 \"#dfdfdf11111\" 한 줄뿐이고 실제 코드 변경 내용을 알 수 없어 정확한 메시지를 작성하기 어렵습니다. 변경 내용이 담긴 diff를 다시 보내주시면 한국어 커밋 메시지를 작성하겠습니다.\n 1 file changed, 1 insertion(+)\n create mode 100644 br-test.py"
+  },
+  {
+    "time": "2026-12-22 03:33:44",
+    "repo": "local_repo",
+    "cmd": "git push -u origin branch_test2",
+    "ok": true,
+    "msg": "remote: \nremote: Create a pull request for 'branch_test2' on GitHub by visiting:        \nremote:      https://github.com/AI-dalhobag8/remote_repo/pull/new/branch_test2        \nremote: \nTo https://github.com/AI-dalhobag8/remote_repo\n * [new branch]      branch_test2 -> branch_test2"
+  },
+  {
+    "time": "2026-12-22 03:34:18",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test'"
+  },
+  {
+    "time": "2026-12-22 03:34:32",
+    "repo": "local_repo",
+    "cmd": "git push -u origin branch_test",
+    "ok": true,
+    "msg": "remote: \nremote: Create a pull request for 'branch_test' on GitHub by visiting:        \nremote:      https://github.com/AI-dalhobag8/remote_repo/pull/new/branch_test        \nremote: \nTo https://github.com/AI-dalhobag8/remote_repo\n * [new branch]      branch_test -> branch_test"
+  },
+  {
+    "time": "2026-12-22 03:34:51",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test2",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test2'"
+  },
+  {
+    "time": "2026-12-22 03:35:19",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test'"
+  },
+  {
+    "time": "2026-12-22 03:35:22",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 03:36:00",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test2",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test2'"
+  },
+  {
+    "time": "2026-12-22 03:36:09",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 03:36:12",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test'"
+  },
+  {
+    "time": "2026-12-22 03:46:40",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test2",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test2'"
+  },
+  {
+    "time": "2026-12-22 03:47:00",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 03:47:05",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test'"
+  },
+  {
+    "time": "2026-12-22 03:47:14",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test2",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test2'"
+  },
+  {
+    "time": "2026-12-22 03:47:28",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 03:47:31",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test2",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test2'"
+  },
+  {
+    "time": "2026-12-22 03:47:35",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 03:47:42",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test'"
+  },
+  {
+    "time": "2026-12-22 03:47:51",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 03:56:03",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test2",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test2'"
+  },
+  {
+    "time": "2026-12-22 03:56:10",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test'"
+  },
+  {
+    "time": "2026-12-22 03:58:16",
+    "repo": "local_repo",
+    "cmd": "git switch -c branch_test3",
+    "ok": true,
+    "msg": "Switched to a new branch 'branch_test3'"
+  },
+  {
+    "time": "2026-12-22 03:58:25",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test'"
+  },
+  {
+    "time": "2026-12-22 03:58:34",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test3",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test3'"
+  },
+  {
+    "time": "2026-12-22 04:09:46",
+    "repo": "local_repo",
+    "cmd": "git branch -d branch_test",
+    "ok": true,
+    "msg": "Deleted branch branch_test (was ef1ab25)."
+  },
+  {
+    "time": "2026-12-22 04:10:43",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 04:11:16",
+    "repo": "local_repo",
+    "cmd": "git switch -c branch_test5 branch_test2",
+    "ok": true,
+    "msg": "Switched to a new branch 'branch_test5'"
+  },
+  {
+    "time": "2026-12-22 04:13:29",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test2",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test2'"
+  },
+  {
+    "time": "2026-12-22 04:22:26",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test5",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test5'"
+  },
+  {
+    "time": "2026-12-22 04:22:31",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 04:22:35",
+    "repo": "local_repo",
+    "cmd": "git switch branch_test3",
+    "ok": true,
+    "msg": "Switched to branch 'branch_test3'"
+  },
+  {
+    "time": "2026-12-22 04:23:16",
+    "repo": "local_repo",
+    "cmd": "git branch -d branch_test2",
+    "ok": true,
+    "msg": "warning: deleting branch 'branch_test2' that has been merged to\n         'refs/remotes/origin/branch_test2', but not yet merged to HEAD"
+  },
+  {
+    "time": "2026-12-22 04:46:01",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/AI-dalhobag8/remote_repo",
+    "ok": false,
+    "msg": "remote: Repository not found.\nfatal: repository 'https://github.com/AI-dalhobag8/remote_repo/' not found"
+  },
+  {
+    "time": "2026-12-22 04:46:01",
+    "repo": "local_repo",
+    "cmd": "git init -b main",
+    "ok": true,
+    "msg": "Initialized empty Git repository in C:/IT/python_workspace/prj_agent_git/git_agent_dir/local_repo/.git/"
+  },
+  {
+    "time": "2026-12-22 04:46:01",
+    "repo": "local_repo",
+    "cmd": "git remote add origin https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 04:46:01",
+    "repo": "local_repo",
+    "cmd": "git config user.name woori",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 04:46:01",
+    "repo": "local_repo",
+    "cmd": "git config user.email 357651569+AI-dalhobag8@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 04:46:20",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 04:46:21",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": false,
+    "msg": "remote: Repository not found.\nfatal: repository 'https://github.com/AI-dalhobag8/remote_repo/' not found"
+  },
+  {
+    "time": "2026-12-22 04:47:44",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 04:47:47",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 04:47:48",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 04:55:18",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "fatal: couldn't find remote ref main"
+  },
+  {
+    "time": "2026-12-22 04:55:23",
+    "repo": "local_repo",
+    "cmd": "git add -- WC1",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 04:55:23",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] WC1 수정 (2026-12-22 04:55:23)",
+    "ok": true,
+    "msg": "[main (root-commit) 1f734f1] [agent] WC1 수정 (2026-12-22 04:55:23)\n 1 file changed, 1 insertion(+)\n create mode 100644 WC1"
+  },
+  {
+    "time": "2026-12-22 04:55:28",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n * [new branch]      main -> main"
+  },
+  {
+    "time": "2026-12-22 04:56:33",
+    "repo": "local_repo",
+    "cmd": "git add -- WC1 WC2",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 04:56:33",
+    "repo": "local_repo",
+    "cmd": "git commit -m WC2",
+    "ok": true,
+    "msg": "[main 148b40b] WC2\n 1 file changed, 1 insertion(+)\n create mode 100644 WC2"
+  },
+  {
+    "time": "2026-12-22 04:56:42",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   1f734f1..148b40b  main -> main"
+  },
+  {
+    "time": "2026-12-22 04:57:15",
+    "repo": "local_repo",
+    "cmd": "git switch -c test_branch1",
+    "ok": true,
+    "msg": "Switched to a new branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 04:58:03",
+    "repo": "local_repo",
+    "cmd": "git add -- wc_b1",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 04:58:03",
+    "repo": "local_repo",
+    "cmd": "git commit -m wc-b1",
+    "ok": true,
+    "msg": "[test_branch1 04b610b] wc-b1\n 1 file changed, 1 insertion(+)\n create mode 100644 wc_b1"
+  },
+  {
+    "time": "2026-12-22 04:58:07",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 04:58:14",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 04:58:32",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch1",
+    "ok": true,
+    "msg": "remote: \nremote: Create a pull request for 'test_branch1' on GitHub by visiting:        \nremote:      https://github.com/AI-dalhobag8/remote_repo/pull/new/test_branch1        \nremote: \nTo https://github.com/AI-dalhobag8/remote_repo\n * [new branch]      test_branch1 -> test_branch1"
+  },
+  {
+    "time": "2026-12-22 04:59:05",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch1",
+    "ok": true,
+    "msg": "Everything up-to-date"
+  },
+  {
+    "time": "2026-12-22 05:01:48",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 05:01:57",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 05:05:35",
+    "repo": "local_repo",
+    "cmd": "git switch -c test_branch2",
+    "ok": true,
+    "msg": "Switched to a new branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 05:05:58",
+    "repo": "local_repo",
+    "cmd": "git add -- wc_b2",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 05:05:58",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] wc_b2 수정 (2026-12-22 05:05:58)",
+    "ok": true,
+    "msg": "[test_branch2 189e3b1] [agent] wc_b2 수정 (2026-12-22 05:05:58)\n 1 file changed, 0 insertions(+), 0 deletions(-)\n create mode 100644 wc_b2"
+  },
+  {
+    "time": "2026-12-22 05:06:02",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 05:06:04",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 05:06:08",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 05:06:15",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 05:07:22",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 05:07:23",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit test_branch1",
+    "ok": true,
+    "msg": "Updating 148b40b..04b610b\nFast-forward\n wc_b1 | 1 +\n 1 file changed, 1 insertion(+)\n create mode 100644 wc_b1"
+  },
+  {
+    "time": "2026-12-22 05:07:37",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 05:07:42",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 05:07:46",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 05:08:13",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 05:08:46",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 05:11:32",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   148b40b..04b610b  main -> main"
+  },
+  {
+    "time": "2026-12-22 05:11:49",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit test_branch1",
+    "ok": true,
+    "msg": "Already up to date."
+  },
+  {
+    "time": "2026-12-22 05:12:19",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit test_branch2",
+    "ok": true,
+    "msg": "Updating 04b610b..189e3b1\nFast-forward\n wc_b2 | 0\n 1 file changed, 0 insertions(+), 0 deletions(-)\n create mode 100644 wc_b2"
+  },
+  {
+    "time": "2026-12-22 05:12:37",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 05:12:43",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 05:13:02",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 05:13:05",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 05:14:48",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 05:14:59",
+    "repo": "local_repo",
+    "cmd": "git push -u origin test_branch2",
+    "ok": true,
+    "msg": "remote: \nremote: Create a pull request for 'test_branch2' on GitHub by visiting:        \nremote:      https://github.com/AI-dalhobag8/remote_repo/pull/new/test_branch2        \nremote: \nTo https://github.com/AI-dalhobag8/remote_repo\n * [new branch]      test_branch2 -> test_branch2"
+  },
+  {
+    "time": "2026-12-22 05:15:15",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 05:15:15",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit test_branch2",
+    "ok": true,
+    "msg": "Already up to date."
+  },
+  {
+    "time": "2026-12-22 05:15:25",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch1",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch1'"
+  },
+  {
+    "time": "2026-12-22 05:15:29",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 05:15:33",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 05:16:38",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit test_branch2",
+    "ok": true,
+    "msg": "Already up to date."
+  },
+  {
+    "time": "2026-12-22 05:20:05",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   04b610b..189e3b1  main -> main"
+  },
+  {
+    "time": "2026-12-22 11:33:09",
+    "repo": "local_repo",
+    "cmd": "git add -- testtest",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 11:33:09",
+    "repo": "local_repo",
+    "cmd": "git commit -m 새 파일 추가 (11111)",
+    "ok": true,
+    "msg": "[main ab211b9] 새 파일 추가 (11111)\n 1 file changed, 1 insertion(+)\n create mode 100644 testtest"
+  },
+  {
+    "time": "2026-12-22 11:33:44",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   189e3b1..ab211b9  main -> main"
+  },
+  {
+    "time": "2026-12-22 11:36:11",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/AI-dalhobag8/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 11:36:29",
+    "repo": "local_repo",
+    "cmd": "git switch test_branch2",
+    "ok": true,
+    "msg": "Switched to branch 'test_branch2'"
+  },
+  {
+    "time": "2026-12-22 14:37:57",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": "ab211b9d4aaba83184e5969a9054195f9a271279\trefs/heads/main\n04b610bab0fb1ae9f1bddcaa4214e67ed7aa9ef5\trefs/heads/test_branch1\n189e3b1a160606dcfab6e9eaa0a82c59ac41d79c\trefs/heads/test_branch2"
+  },
+  {
+    "time": "2026-12-22 14:42:19",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:19",
+    "repo": "local_repo",
+    "cmd": "git init -b main",
+    "ok": true,
+    "msg": "Initialized empty Git repository in C:/IT/python_workspace/prj_agent_git/git_agent_dir/local_repo/.git/"
+  },
+  {
+    "time": "2026-12-22 14:42:20",
+    "repo": "local_repo",
+    "cmd": "git remote add origin https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:20",
+    "repo": "local_repo",
+    "cmd": "git config user.name AI-dalhobag8",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:20",
+    "repo": "local_repo",
+    "cmd": "git config user.email 357651569+AI-dalhobag8@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:29",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:30",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:42:34",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:48:33",
+    "repo": "local_repo",
+    "cmd": "git add -- main_1",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:48:33",
+    "repo": "local_repo",
+    "cmd": "git commit -m 새 파일 추가",
+    "ok": true,
+    "msg": "[main (root-commit) cc7abe4] 새 파일 추가\n 1 file changed, 1 insertion(+)\n create mode 100644 main_1"
+  },
+  {
+    "time": "2026-12-22 14:48:52",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n * [new branch]      main -> main"
+  },
+  {
+    "time": "2026-12-22 14:50:28",
+    "repo": "local_repo",
+    "cmd": "git add -- main_11",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 14:50:28",
+    "repo": "local_repo",
+    "cmd": "git commit -m 두번째 신규파일",
+    "ok": true,
+    "msg": "[main c11aa3d] 두번째 신규파일\n 1 file changed, 1 insertion(+)\n create mode 100644 main_11"
+  },
+  {
+    "time": "2026-12-22 14:50:30",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   cc7abe4..c11aa3d  main -> main"
+  },
+  {
+    "time": "2026-12-22 14:52:23",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/AI-dalhobag8/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 14:56:57",
+    "repo": "local_repo",
+    "cmd": "git switch -c br",
+    "ok": true,
+    "msg": "Switched to a new branch 'br'"
+  },
+  {
+    "time": "2026-12-22 14:57:19",
+    "repo": "local_repo",
+    "cmd": "git switch -c branch1",
+    "ok": true,
+    "msg": "Switched to a new branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 14:57:55",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 14:58:00",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 14:58:04",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 14:58:36",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 14:59:06",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 14:59:14",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:01:06",
+    "repo": "local_repo",
+    "cmd": "git add -- test/main_2",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 15:01:06",
+    "repo": "local_repo",
+    "cmd": "git commit -m test폴더를 branch1에만 커밋",
+    "ok": true,
+    "msg": "[branch1 c5842e9] test폴더를 branch1에만 커밋\n 1 file changed, 1 insertion(+)\n create mode 100644 test/main_2"
+  },
+  {
+    "time": "2026-12-22 15:01:30",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:01:35",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:04:34",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:05:59",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:07:33",
+    "repo": "local_repo",
+    "cmd": "git push -u origin branch1",
+    "ok": true,
+    "msg": "remote: \nremote: Create a pull request for 'branch1' on GitHub by visiting:        \nremote:      https://github.com/AI-dalhobag8/remote_repo/pull/new/branch1        \nremote: \nTo https://github.com/AI-dalhobag8/remote_repo\n * [new branch]      branch1 -> branch1"
+  },
+  {
+    "time": "2026-12-22 15:09:23",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:09:23",
+    "repo": "local_repo",
+    "cmd": "git merge --no-edit branch1",
+    "ok": true,
+    "msg": "Updating 7db1da1..c5842e9\nFast-forward\n test/main_2 | 1 +\n 1 file changed, 1 insertion(+)\n create mode 100644 test/main_2"
+  },
+  {
+    "time": "2026-12-22 15:10:36",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:10:45",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:17:38",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:17:42",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:26:06",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:26:37",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:27:02",
+    "repo": "local_repo",
+    "cmd": "git branch -d br",
+    "ok": true,
+    "msg": "Deleted branch br (was 7db1da1)."
+  },
+  {
+    "time": "2026-12-22 15:27:18",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:32:55",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:34:32",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-22 15:40:14",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-22 15:42:29",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   7db1da1..c5842e9  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:05:04",
+    "repo": "git_agent_dir",
+    "cmd": "git clone https://github.com/AI-dalhobag8/remote_repo C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo",
+    "ok": true,
+    "msg": "Cloning into 'C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo'..."
+  },
+  {
+    "time": "2026-12-22 16:05:04",
+    "repo": "teammate_repo",
+    "cmd": "git config user.name teammate",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:04",
+    "repo": "teammate_repo",
+    "cmd": "git config user.email teammate@example.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:04",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:04",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:04",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 16:05:04",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at c5842e9 test폴더를 branch1에만 커밋"
+  },
+  {
+    "time": "2026-12-22 16:05:04",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:05:04",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main c63d7ca] 팀원 : README.md 수정\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-22 16:05:06",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   c5842e9..c63d7ca  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:07:26",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:07:26",
+    "repo": "local_repo",
+    "cmd": "git commit -m 1시간전 받은거 2222222222222추가해서 올림",
+    "ok": true,
+    "msg": "[main 23b2cde] 1시간전 받은거 2222222222222추가해서 올림\n 1 file changed, 1 insertion(+)"
+  },
+  {
+    "time": "2026-12-22 16:07:35",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/AI-dalhobag8/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want "
+  },
+  {
+    "time": "2026-12-22 16:08:12",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/AI-dalhobag8/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:10:18",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:10:35",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main 77c7809] Merge branch 'main' of https://github.com/AI-dalhobag8/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:10:45",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   c63d7ca..77c7809  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:26:49",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:26:50",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": "From https://github.com/AI-dalhobag8/remote_repo\n   c63d7ca..77c7809  main       -> origin/main"
+  },
+  {
+    "time": "2026-12-22 16:26:50",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 16:26:50",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 77c7809 Merge branch 'main' of https://github.com/AI-dalhobag8/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:26:50",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:26:50",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main a38c159] 팀원 : README.md 수정\n 1 file changed, 1 insertion(+), 4 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 16:26:51",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   77c7809..a38c159  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:32:38",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:32:38",
+    "repo": "local_repo",
+    "cmd": "git commit -m 3번작업자 나",
+    "ok": true,
+    "msg": "[main d1417ac] 3번작업자 나\n 1 file changed, 6 insertions(+)"
+  },
+  {
+    "time": "2026-12-22 16:32:46",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/AI-dalhobag8/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want "
+  },
+  {
+    "time": "2026-12-22 16:33:13",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/AI-dalhobag8/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:34:29",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:34:49",
+    "repo": "local_repo",
+    "cmd": "git merge --abort",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:35:07",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/AI-dalhobag8/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want "
+  },
+  {
+    "time": "2026-12-22 16:35:12",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/AI-dalhobag8/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:35:48",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:35:56",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main 5d1dd45] Merge branch 'main' of https://github.com/AI-dalhobag8/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:36:05",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   a38c159..5d1dd45  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:37:22",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/AI-dalhobag8/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:37:23",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": "From https://github.com/AI-dalhobag8/remote_repo\n   a38c159..5d1dd45  main       -> origin/main"
+  },
+  {
+    "time": "2026-12-22 16:37:23",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-22 16:37:23",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 5d1dd45 Merge branch 'main' of https://github.com/AI-dalhobag8/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:37:23",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:37:23",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[main c56d989] 팀원 : README.md 수정\n 1 file changed, 7 insertions(+), 3 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 16:37:25",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   5d1dd45..c56d989  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:38:49",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:38:49",
+    "repo": "local_repo",
+    "cmd": "git commit -m 충돌 해결 후 추가 코드  버전4",
+    "ok": true,
+    "msg": "[main 3a04ad2] 충돌 해결 후 추가 코드  버전4\n 1 file changed, 4 insertions(+), 2 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 16:38:55",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/AI-dalhobag8/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want "
+  },
+  {
+    "time": "2026-12-22 16:39:08",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/AI-dalhobag8/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 16:39:29",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:39:29",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main 1f54974] Merge branch 'main' of https://github.com/AI-dalhobag8/remote_repo"
+  },
+  {
+    "time": "2026-12-22 16:39:32",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   c56d989..1f54974  main -> main"
+  },
+  {
+    "time": "2026-12-22 16:49:49",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 16:49:49",
+    "repo": "local_repo",
+    "cmd": "git commit -m README.md에 Git 협업 실습 작업 기록 문서를 새로 작성 (순서 요약, 명령 정리, 3단 구조, 배운 점)",
+    "ok": true,
+    "msg": "[main 1e7485d] README.md에 Git 협업 실습 작업 기록 문서를 새로 작성 (순서 요약, 명령 정리, 3단 구조, 배운 점)\n 1 file changed, 48 insertions(+), 14 deletions(-)"
+  },
+  {
+    "time": "2026-12-22 16:49:50",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/AI-dalhobag8/remote_repo\n   1f54974..1e7485d  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:03:24",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/jmin0727/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:03:24",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "edaca0d89ae580467486e923d682b09cec62cc32\trefs/heads/branch1\na060e720393c9c648c4ca304138c6c72a2e3c94a\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 17:03:26",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "edaca0d89ae580467486e923d682b09cec62cc32\trefs/heads/branch1\na060e720393c9c648c4ca304138c6c72a2e3c94a\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 17:04:23",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": "edaca0d89ae580467486e923d682b09cec62cc32\trefs/heads/branch1\n01672bc9a92c6b1bb552703f3787c17eeb123a43\trefs/heads/main"
+  },
+  {
+    "time": "2026-12-22 17:05:25",
+    "repo": "git_agent_dir",
+    "cmd": "git clone https://github.com/jmin0727/remote_repo C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\local_repo",
+    "ok": true,
+    "msg": "Cloning into 'C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\local_repo'..."
+  },
+  {
+    "time": "2026-12-22 17:05:25",
+    "repo": "local_repo",
+    "cmd": "git config user.name AI-dalhobag8",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:05:25",
+    "repo": "local_repo",
+    "cmd": "git config user.email 357651569+AI-dalhobag8@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:06:21",
+    "repo": "local_repo",
+    "cmd": "git add -- LKH",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:06:21",
+    "repo": "local_repo",
+    "cmd": "git commit -m LKH 파일에 내용 추가 (정민 초대 첫 프로그램)",
+    "ok": true,
+    "msg": "[main 3d7f157] LKH 파일에 내용 추가 (정민 초대 첫 프로그램)\n 1 file changed, 3 insertions(+)"
+  },
+  {
+    "time": "2026-12-22 17:06:25",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/jmin0727/remote_repo\n   01672bc..3d7f157  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:08:12",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/jmin0727/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:09:34",
+    "repo": "local_repo",
+    "cmd": "git add -- LKH",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:09:34",
+    "repo": "local_repo",
+    "cmd": "git commit -m 내가먼저라고 우긴 파일",
+    "ok": true,
+    "msg": "[main 1ff9c0e] 내가먼저라고 우긴 파일\n 1 file changed, 2 insertions(+)"
+  },
+  {
+    "time": "2026-12-22 17:09:50",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/jmin0727/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/jmin0727/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to integ"
+  },
+  {
+    "time": "2026-12-22 17:09:58",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/jmin0727/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:10:29",
+    "repo": "local_repo",
+    "cmd": "git add -- LKH",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:10:31",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main 1bce80c] Merge branch 'main' of https://github.com/jmin0727/remote_repo"
+  },
+  {
+    "time": "2026-12-22 17:10:34",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/jmin0727/remote_repo\n   214d604..1bce80c  main -> main"
+  },
+  {
+    "time": "2026-12-22 17:59:38",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/jmin0727/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 17:59:47",
+    "repo": "local_repo",
+    "cmd": "git add -- LKH",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 17:59:47",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] LKH 수정 (2026-12-22 17:59:47)",
+    "ok": true,
+    "msg": "[main aadd778] [agent] LKH 수정 (2026-12-22 17:59:47)\n 1 file changed, 6 insertions(+)\n create mode 100644 LKH"
+  },
+  {
+    "time": "2026-12-22 18:01:10",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/jmin0727/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 18:01:28",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/jmin0727/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-22 18:02:17",
+    "repo": "local_repo",
+    "cmd": "git add -- LKH",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-22 18:02:17",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] LKH 수정 (2026-12-22 18:02:17)",
+    "ok": true,
+    "msg": "[main 3abcd25] [agent] LKH 수정 (2026-12-22 18:02:17)\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-22 18:02:21",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/jmin0727/remote_repo\n   31426e0..3abcd25  main -> main"
+  },
+  {
+    "time": "2026-12-22 18:02:57",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": true,
+    "msg": "From https://github.com/jmin0727/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-23 10:08:58",
+    "repo": "git_agent_dir",
+    "cmd": "git clone https://github.com/jmin0727/remote_repo C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo",
+    "ok": true,
+    "msg": "Cloning into 'C:\\IT\\python_workspace\\prj_agent_git\\git_agent_dir\\teammate_repo'..."
+  },
+  {
+    "time": "2026-12-23 10:08:58",
+    "repo": "teammate_repo",
+    "cmd": "git config user.name teammate",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:08:58",
+    "repo": "teammate_repo",
+    "cmd": "git config user.email teammate@example.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:08:58",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/jmin0727/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:08:58",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:08:58",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Already on 'main'"
+  },
+  {
+    "time": "2026-12-23 10:08:58",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 85492ae Update LKH with additional text and lyrics"
+  },
+  {
+    "time": "2026-12-23 10:08:58",
+    "repo": "teammate_repo",
+    "cmd": "git add -- LKH",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:08:58",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : LKH 수정",
+    "ok": true,
+    "msg": "[main 89cc200] 팀원 : LKH 수정\n 1 file changed, 2 insertions(+), 2 deletions(-)"
+  },
+  {
+    "time": "2026-12-23 10:09:00",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/jmin0727/remote_repo\n   85492ae..89cc200  main -> main"
+  },
+  {
+    "time": "2026-12-23 10:09:15",
+    "repo": "local_repo",
+    "cmd": "git add -- LKH",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:09:15",
+    "repo": "local_repo",
+    "cmd": "git commit -m 충돌체크",
+    "ok": true,
+    "msg": "[main 212c426] 충돌체크\n 1 file changed, 6 insertions(+)\n create mode 100644 LKH"
+  },
+  {
+    "time": "2026-12-23 10:09:19",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/jmin0727/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/jmin0727/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to integ"
+  },
+  {
+    "time": "2026-12-23 10:09:22",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/jmin0727/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-23 10:15:25",
+    "repo": "local_repo",
+    "cmd": "git add -- 직박구리/홍길동_이력서_수정.pdf",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:15:31",
+    "repo": "local_repo",
+    "cmd": "git add -- 직박구리/홍길동_이력서_수정.pdf",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:15:39",
+    "repo": "local_repo",
+    "cmd": "git merge --abort",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:15:47",
+    "repo": "local_repo",
+    "cmd": "git add -- 직박구리/이력서_홍길동.txt",
+    "ok": true,
+    "msg": "warning: in the working copy of '직박구리/이력서_홍길동.txt', LF will be replaced by CRLF the next time Git touches it"
+  },
+  {
+    "time": "2026-12-23 10:15:47",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] 직박구리/이력서_홍길동.txt 수정 (2026-12-23 10:15:47)",
+    "ok": true,
+    "msg": "[main 676c5b6] [agent] 직박구리/이력서_홍길동.txt 수정 (2026-12-23 10:15:47)\n 1 file changed, 144 insertions(+)\n create mode 100644 직박구리/이력서_홍길동.txt"
+  },
+  {
+    "time": "2026-12-23 10:17:52",
+    "repo": "local_repo",
+    "cmd": "git switch -c branch1 --track origin/branch1",
+    "ok": true,
+    "msg": "Switched to a new branch 'branch1'"
+  },
+  {
+    "time": "2026-12-23 10:18:55",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/jmin0727/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:18:56",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:18:56",
+    "repo": "teammate_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to a new branch 'branch1'"
+  },
+  {
+    "time": "2026-12-23 10:18:56",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/branch1",
+    "ok": true,
+    "msg": "HEAD is now at edaca0d test 폴더를 branch1에만 커밋"
+  },
+  {
+    "time": "2026-12-23 10:18:56",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:18:56",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[branch1 9fc7641] 팀원 : README.md 수정\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-23 10:18:58",
+    "repo": "teammate_repo",
+    "cmd": "git push origin branch1",
+    "ok": true,
+    "msg": "To https://github.com/jmin0727/remote_repo\n   edaca0d..9fc7641  branch1 -> branch1"
+  },
+  {
+    "time": "2026-12-23 10:19:08",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-23 10:19:29",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:19:32",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/jmin0727/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/jmin0727/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to integ"
+  },
+  {
+    "time": "2026-12-23 10:19:46",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/jmin0727/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:19:46",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:19:46",
+    "repo": "teammate_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-23 10:19:46",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/main",
+    "ok": true,
+    "msg": "HEAD is now at 89cc200 팀원 : LKH 수정"
+  },
+  {
+    "time": "2026-12-23 10:19:46",
+    "repo": "teammate_repo",
+    "cmd": "git add -- LKH",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:19:46",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : LKH 수정",
+    "ok": true,
+    "msg": "[main 5ca7777] 팀원 : LKH 수정\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-23 10:19:48",
+    "repo": "teammate_repo",
+    "cmd": "git push origin main",
+    "ok": true,
+    "msg": "To https://github.com/jmin0727/remote_repo\n   89cc200..5ca7777  main -> main"
+  },
+  {
+    "time": "2026-12-23 10:19:57",
+    "repo": "local_repo",
+    "cmd": "git add -- LKH",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:20:01",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": false,
+    "msg": "To https://github.com/jmin0727/remote_repo\n ! [rejected]        main -> main (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/jmin0727/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to integ"
+  },
+  {
+    "time": "2026-12-23 10:20:03",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin main",
+    "ok": false,
+    "msg": "From https://github.com/jmin0727/remote_repo\n * branch            main       -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-23 10:36:45",
+    "repo": "local_repo",
+    "cmd": "git add -- LKH",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:36:48",
+    "repo": "local_repo",
+    "cmd": "git commit --no-edit",
+    "ok": true,
+    "msg": "[main 9b483f5] Merge branch 'main' of https://github.com/jmin0727/remote_repo"
+  },
+  {
+    "time": "2026-12-23 10:36:51",
+    "repo": "local_repo",
+    "cmd": "git push -u origin main",
+    "ok": true,
+    "msg": "To https://github.com/jmin0727/remote_repo\n   5ca7777..9b483f5  main -> main"
+  },
+  {
+    "time": "2026-12-23 10:36:59",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-23 10:37:02",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-23 10:37:05",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-23 10:37:07",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-23 10:39:06",
+    "repo": "local_repo",
+    "cmd": "git add -- 직박구리/이력서_홍길동_포트폴리오.pdf",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:39:06",
+    "repo": "local_repo",
+    "cmd": "git commit -m [agent] 직박구리/이력서_홍길동_포트폴리오.pdf 수정 (2026-12-23 10:39:06)",
+    "ok": true,
+    "msg": "[main 38f9c7b] [agent] 직박구리/이력서_홍길동_포트폴리오.pdf 수정 (2026-12-23 10:39:06)\n 1 file changed, 0 insertions(+), 0 deletions(-)\n create mode 100644 직박구리/이력서_홍길동_포트폴리오.pdf"
+  },
+  {
+    "time": "2026-12-23 10:39:58",
+    "repo": "local_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-23 10:41:18",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/jmin0727/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:41:19",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": "From https://github.com/jmin0727/remote_repo\n   5ca7777..8c3c4f8  main       -> origin/main"
+  },
+  {
+    "time": "2026-12-23 10:41:19",
+    "repo": "teammate_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Switched to branch 'branch1'"
+  },
+  {
+    "time": "2026-12-23 10:41:19",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/branch1",
+    "ok": true,
+    "msg": "HEAD is now at 9fc7641 팀원 : README.md 수정"
+  },
+  {
+    "time": "2026-12-23 10:41:19",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:41:19",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[branch1 5561528] 팀원 : README.md 수정\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-23 10:41:21",
+    "repo": "teammate_repo",
+    "cmd": "git push origin branch1",
+    "ok": true,
+    "msg": "To https://github.com/jmin0727/remote_repo\n   9fc7641..5561528  branch1 -> branch1"
+  },
+  {
+    "time": "2026-12-23 10:41:34",
+    "repo": "teammate_repo",
+    "cmd": "git remote set-url origin https://github.com/jmin0727/remote_repo",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:41:35",
+    "repo": "teammate_repo",
+    "cmd": "git fetch origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:41:35",
+    "repo": "teammate_repo",
+    "cmd": "git switch branch1",
+    "ok": true,
+    "msg": "Already on 'branch1'"
+  },
+  {
+    "time": "2026-12-23 10:41:35",
+    "repo": "teammate_repo",
+    "cmd": "git reset --hard origin/branch1",
+    "ok": true,
+    "msg": "HEAD is now at 5561528 팀원 : README.md 수정"
+  },
+  {
+    "time": "2026-12-23 10:41:35",
+    "repo": "teammate_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:41:35",
+    "repo": "teammate_repo",
+    "cmd": "git commit -m 팀원 : README.md 수정",
+    "ok": true,
+    "msg": "[branch1 fd60526] 팀원 : README.md 수정\n 1 file changed, 1 insertion(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-23 10:41:37",
+    "repo": "teammate_repo",
+    "cmd": "git push origin branch1",
+    "ok": true,
+    "msg": "To https://github.com/jmin0727/remote_repo\n   5561528..fd60526  branch1 -> branch1"
+  },
+  {
+    "time": "2026-12-23 10:41:45",
+    "repo": "local_repo",
+    "cmd": "git add -- README.md",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 10:41:45",
+    "repo": "local_repo",
+    "cmd": "git commit -m sds",
+    "ok": true,
+    "msg": "[branch1 4592493] sds\n 1 file changed, 55 insertions(+), 1 deletion(-)"
+  },
+  {
+    "time": "2026-12-23 10:41:51",
+    "repo": "local_repo",
+    "cmd": "git push -u origin branch1",
+    "ok": false,
+    "msg": "To https://github.com/jmin0727/remote_repo\n ! [rejected]        branch1 -> branch1 (non-fast-forward)\nerror: failed to push some refs to 'https://github.com/jmin0727/remote_repo'\nhint: Updates were rejected because the tip of your current branch is behind\nhint: its remote counterpart. If you want to"
+  },
+  {
+    "time": "2026-12-23 10:41:55",
+    "repo": "local_repo",
+    "cmd": "git pull --no-rebase --no-edit origin branch1",
+    "ok": false,
+    "msg": "From https://github.com/jmin0727/remote_repo\n * branch            branch1    -> FETCH_HEAD"
+  },
+  {
+    "time": "2026-12-23 10:42:58",
+    "repo": "local_repo",
+    "cmd": "git merge --abort",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 12:47:20",
+    "repo": "local_repo",
+    "cmd": "git switch main",
+    "ok": true,
+    "msg": "Switched to branch 'main'"
+  },
+  {
+    "time": "2026-12-23 15:50:21",
+    "repo": "git_agent_dir",
+    "cmd": "git ls-remote --heads https://github.com/AI-dalhobag8/GitDropAgent",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:21",
+    "repo": "local_repo",
+    "cmd": "git init -b main",
+    "ok": true,
+    "msg": "Initialized empty Git repository in C:/IT/python_workspace/prj_agent_git/git_agent_dir/local_repo/.git/"
+  },
+  {
+    "time": "2026-12-23 15:50:21",
+    "repo": "local_repo",
+    "cmd": "git remote add origin https://github.com/AI-dalhobag8/GitDropAgent",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:21",
+    "repo": "local_repo",
+    "cmd": "git config user.name AgentDev",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:21",
+    "repo": "local_repo",
+    "cmd": "git config user.email 357651569+AI-dalhobag8@users.noreply.github.com",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:36",
+    "repo": "local_repo",
+    "cmd": "git remote set-url origin https://github.com/AI-dalhobag8/GitDropAgent",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:37",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  },
+  {
+    "time": "2026-12-23 15:50:39",
+    "repo": "local_repo",
+    "cmd": "git ls-remote --heads origin",
+    "ok": true,
+    "msg": ""
+  }
+]
