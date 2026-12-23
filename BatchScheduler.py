@@ -8,6 +8,19 @@ logging.basicConfig(
     format="%(asctime)s [%(levelname)s] %(message)s",
 )
 
+# 매일 오전 9시 실행 (중복 실행 방지, 놓친 작업 5분 내 보완 실행)
+    scheduler.add_job(
+        batch_job,
+        trigger="cron",
+        hour=9,
+        minute=0,
+        id="daily_batch",
+        replace_existing=True,
+        max_instances=1,
+        coalesce=True,
+        misfire_grace_time=300,
+    )
+
 def shutdown_handler(signum, frame):
     logger.info("종료 신호(%s) 수신, 스케줄러 종료 중...", signum)
     scheduler.shutdown(wait=False)
