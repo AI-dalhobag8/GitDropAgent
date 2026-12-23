@@ -1,10 +1,10 @@
 import os
 import platform
-import psutil  # 미설치 시: pip install psutil
+import psutil  #: pip install psutil
 import torch
 
 print("=" * 40)
-print("1. OS & Python 환경 정보")
+print("1. OS & Python dev info")
 print("=" * 40)
 print(f"OS           : {platform.system()} {platform.release()} ({platform.machine()})")
 print(f"Python 버전  : {platform.python_version()}")
