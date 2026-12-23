@@ -2,7 +2,7 @@
 import re
 from pydantic import BaseModel, EmailStr, Field, ValidationError, field_validator
 
-
+# ---- 사용자 입력 스키마 클래스 정의 --------------
 class UserInputSchema(BaseModel):
     username: str = Field(..., min_length=2, max_length=20)
     email: EmailStr
