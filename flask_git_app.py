@@ -8,7 +8,6 @@
 #     [2단] local_repo  : 로컬 Git 저장소           workspace --> local  = add + commit
 #     [3단] remote_repo : 원격 저장소(Bare/GitHub)  local     --> remote = push
 #                                                   remote    --> local  = pull
-#
 #   화면(templates)
 #     index.html        : 공통 레이아웃(헤더/네비/모달) - 페이지 이동은 ajax 로 본문만 교체
 #     _board.html       : 3단 보드 (파일 드래그 앤 드롭 = git 명령)
