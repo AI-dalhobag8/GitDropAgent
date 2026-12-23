@@ -2,6 +2,7 @@ import logging
 import time
 from apscheduler.schedulers.background import BackgroundScheduler
 
+# basic config   
 logging.basicConfig(
     level=logging.INFO,
     format="%(asctime)s [%(levelname)s] %(message)s",
@@ -13,6 +14,7 @@ def batch_job():
     time.sleep(1)
     logging.info("배치 작업 완료")
 
+# main call
 def main():
     scheduler = BackgroundScheduler(timezone="Asia/Seoul")
 
